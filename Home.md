@@ -10,7 +10,7 @@ Therefore, please read carefully the following statement:
 
 # Open Facts Food disclaimer
 
-Accuracy of the information and data provided
+## Accuracy of the information and data provided
 Open Food Facts does not guarantee the accuracy of the information and data present on the site and in the database (included, but not limited to, the product data: photos, barcode, name, generic name, quantity, packaging, brands, categories, origins, labels, certifications, awards, packaging codes, ingredients, additives, allergens, traces, nutrition facts, ecological data etc.).
 
 The information and data is entered by contributors to the site. It can contain errors due for instance to inaccurate information on labels and packaging, manual input of data, or processing of data.
@@ -28,10 +28,10 @@ Furthermore, all the food products are not present on Open Food Facts, given the
 
 The averages and other statistical information are computed on the basis of products and data present in the Open Food Facts database, and not on all the existing products on the market. Similarly, the comparisons to averages, and product comparisons, are established on the basis of products and data present in the Open Food Facts database.
 
-Warning
+## Warning
 The information and data is provided only for indicative information. It can contain errors and must not be used for medical purposes.
 
-Disclaimer
+## Disclaimer
 The service is provided as-is. Open Food Facts does not guarantee its conformity to any particular use, and does not guarantee its compatibility with any third-party services.
 
 Similarly, the information and data is provided as-is. Open Food Facts does not guarantee its accuracy, completeness, comprehensiveness and conformity to any particular use.
