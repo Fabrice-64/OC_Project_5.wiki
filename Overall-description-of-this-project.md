@@ -6,6 +6,8 @@ It is developed using Python 3.8
 Libraries are the following ones:
 * TBD
 
+# Overall architecture
+
 # Core functionalities
 The core functionalities can be described as follows:
 * Get a part of Open Food Facts DB available offline;
