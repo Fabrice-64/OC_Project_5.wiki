@@ -6,7 +6,8 @@ It is developed using Python 3.8
 Libraries are the following ones:
 * TBD
 
-# Overall architecture
+# Overall design
+![Program design](Overall_Design.png)
 
 # Core functionalities
 The core functionalities can be described as follows:
