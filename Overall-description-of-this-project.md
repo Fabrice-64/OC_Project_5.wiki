@@ -7,7 +7,7 @@ Libraries are the following ones:
 * TBD
 
 # Overall design
-![Program design](Overall_Design.png)
+![Overall design of the program](https://github.com/Fabrice-64/OC_Project_5/blob/master/Overall_Design.png)
 
 # Core functionalities
 The core functionalities can be described as follows:
