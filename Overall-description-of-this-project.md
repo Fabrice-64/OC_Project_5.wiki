@@ -11,11 +11,9 @@ Libraries are the following ones:
 
 # Core functionalities
 The core functionalities can be described as follows:
-* Get a part of Open Food Facts DB available offline;
-* Get access to a console where the user can ask for an item 
-* Then 2 possibilities:
-1.  The item is in the DB:
-  * it sends back the data available on this very item
-  * and a link to OFF DB towards the current data of this item
-2.  The item is NOT in the DB:
-  it sends back an invitation for a new request
+* Fetch a part of Open Food Facts DB available offline;
+1. The user may choose some categories of products from a list
+2. The excerpt of the database is downloaded and transferred to a mySQL database, where it is sorted out
+* Compare food items through the criteria stored in the DB
+3. Get access to a console where he can ask for an item to compare some criterion with equivalent items.
+4. The user can subsequently compare another item or quit.
