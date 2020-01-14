@@ -4,7 +4,7 @@ This project is being developed by Fabrice-64, student at OpenClassrooms.
 
 Any comment is welcomed at : fabricejaouen@yahoo.com
 
-# Warning
+# Overall Information
 Open Food Facts is an open database based on crowd sourcing. Therefore these data cannot be regarded as a sufficient source of information in case of medical condition: the data provided are only a help in your own decision process.
 
 Therefore, please read carefully the following statement:
