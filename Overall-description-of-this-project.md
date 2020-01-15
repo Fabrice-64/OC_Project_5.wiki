@@ -1,5 +1,3 @@
-# Aim of this project
-This project aims at helping a user to collect pieces of information from Open Food Facts DataBase.
 
 # Requirements
 It is developed using Python 3.8
