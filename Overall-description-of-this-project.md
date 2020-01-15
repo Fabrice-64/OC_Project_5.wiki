@@ -10,6 +10,12 @@ Libraries are the following ones:
 ![Overall design of the program](https://github.com/Fabrice-64/OC_Project_5/blob/master/Overall_Design.png)
 
 # Core functionalities
+Two Roles are differentiated: 
+the normal User, who is interested in consulting the database for his own interest;
+the Administrator, who sets up the database and makes it ready for the User.
+
+Therefore, the functionalities to each and everyone may get access to are basically different. They are listed here below :
+
 The core functionalities can be described as follows:
 * Fetch a part of Open Food Facts DB available offline;
 1. The user may choose some categories of products from a list
