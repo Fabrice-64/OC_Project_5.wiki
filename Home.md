@@ -5,7 +5,7 @@ This project is being developed by Fabrice-64, student at OpenClassrooms.
 Any comment is welcomed at : fabricejaouen@yahoo.com
 
 # Aim of this project
-This project aims at helping a user to collect pieces of information from Open Food Facts DataBase.
+This project aims at helping a User to select from Open Food Facts DataBase a food item with a better nutrition grade and get enough piece of information to make a sound  and healthier choice.
 
 # Overall Information
 Open Food Facts is an open database based on crowd sourcing. Therefore these data cannot be regarded as a sufficient source of information in case of medical condition: the data provided are only a help in your own decision process.
