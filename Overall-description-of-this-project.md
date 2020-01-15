@@ -11,8 +11,8 @@ Libraries are the following ones:
 
 # Core functionalities
 Two Roles are differentiated: 
-the normal User, who is interested in consulting the database for his own interest;
-the Administrator, who sets up the database and makes it ready for the User.
+* the normal User, who is interested in consulting the database for his own interest;
+* the Administrator, who sets up the database and makes it ready for the User.
 
 Therefore, the functionalities to each and everyone may get access to are basically different. They are listed here below :
 
