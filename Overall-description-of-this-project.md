@@ -3,8 +3,8 @@
 
 # Core functionalities
 Two Roles are differentiated: 
-* the normal User, who is interested in consulting the database for his own interest;
-* the Administrator, who sets up the database and makes it ready for the User.
+* the normal User, who is interested in consulting the database for his own interest
+* the Administrator, who sets up the database and makes it ready for the User
 
 Therefore, the functionalities to each and everyone may get access to are basically different. They are listed here below :
 ## Administrator
@@ -14,12 +14,16 @@ Therefore, the functionalities to each and everyone may get access to are basica
 
 ## User
 The core functionalities can be described as follows:
-* Fetch a part of Open Food Facts DB available offline;
-1. The user may choose some categories of products from a list
-2. The excerpt of the database is downloaded and transferred to a mySQL database, where it is sorted out
-* Compare food items through the criteria stored in the DB
-3. Get access to a console where he can ask for an item to compare some criterion with equivalent items.
-4. The user can subsequently compare another item or quit.
+* Out of the downloaded part of Open Food Facts DB, get a list of items corresponding with selected criteria
+* Record the result in a separate file
+
+### User's guide
+
+1. The user may choose one  category of products from a list and the name of the product
+2. Once his selection is validated, the database returns a list of products sorted out in accordance with the nutrition grade
+3. If the product name is not found in the database, the user is proposed to select another name
+4. Then the user may record this results if he wants to.
+5. The user has the choice either to quit or to make a second search
 
 # Requirements
 This application is developed using Python 3.8 and mySQL
