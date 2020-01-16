@@ -10,13 +10,14 @@ Therefore, the functionalities to each and everyone may get access to are basica
 ## Administrator
 * Create a new database
 * Select categories of food to be downloaded from Open Food Facts
+* Fill the database with those items
 * Partly or totally empty the database
 
 ## User
 The core functionalities can be described as follows:
-* Out of the downloaded part of Open Food Facts DB, get a list of items corresponding with selected criteria
+* Out of the downloaded part of Open Food Facts DB, get a list of items corresponding with the selected criteria
 * Record the result in a separate file
-* Add an item in the database if not recorded
+* Add an item in the database if not already recorded
 
 ### User's guide
 
