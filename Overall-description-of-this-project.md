@@ -16,6 +16,7 @@ Therefore, the functionalities to each and everyone may get access to are basica
 The core functionalities can be described as follows:
 * Out of the downloaded part of Open Food Facts DB, get a list of items corresponding with selected criteria
 * Record the result in a separate file
+* Add an item in the database if not recorded
 
 ### User's guide
 
