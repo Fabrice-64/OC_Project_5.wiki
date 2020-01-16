@@ -1,5 +1,5 @@
 # Overall design
-![Overall design of the program](https://github.com/Fabrice-64/OC_Project_5/blob/master/Overall_Design.png)
+![Overall design of the program]Documentation/Overall_Design.png
 
 # Core functionalities
 Two Roles are differentiated: 
