@@ -7,7 +7,6 @@ Two Roles are differentiated:
 
 Therefore, the functionalities to each and everyone may get access to are basically different. They are listed here below :
 ## Administrator
-* Create a new database
 * Select categories of food to be downloaded from Open Food Facts
 * Upload the items in the DB
 * Partly or totally empty the database
