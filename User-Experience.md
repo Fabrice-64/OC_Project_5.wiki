@@ -19,3 +19,12 @@ The login as an administrator gives access to the following functionalities:
 * Select categories of food and download them Open Food Facts
 * Upload the items in the DB
 * Partly or totally empty the database
+
+# Login as a customer
+The customer has access to the following functionalities:
+* Out the criteria category, product name and nutrition grade, he gets a list of comparable products with a better nutrition grade.
+* He may record the result in a separate file
+* He may retrieve his search later on.
+* Add or append an item or some details in the database if they are not already recorded.
+* The customer is always given the choice either to do a second search or to quit.
+
