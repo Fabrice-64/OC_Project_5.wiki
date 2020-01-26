@@ -7,20 +7,6 @@ Two Roles are differentiated:
 
 Therefore, the functionalities to each and everyone may get access to are basically different. They are listed here below :
 
-## User
-The core functionalities can be described as follows:
-* Out of the downloaded part of Open Food Facts DB, get a list of items corresponding with the selected criteria
-* Record the result in a separate file
-* Add or append an item in the database if not already recorded
-
-### User's guide
-
-1. The user may choose one  category of products from a list and the name of the product
-2. Once his selection is validated, the database returns a list of products sorted out in accordance with the nutrition grade
-3. If the product name is not found in the database, the user is proposed to select another name
-4. Then the user may record this results if he wants to.
-5. The user has the choice either to quit or to make a second search
-
 # Requirements
 This application is developed using Python 3.8 and mySQL
 A requirements.txt file has been set up for further use of this Application.
