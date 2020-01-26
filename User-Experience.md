@@ -16,4 +16,6 @@ Rmk: the login functionality is a basic one and does not include any authenticat
 
 # Login as an administrator
 The login as an administrator gives access to the following functionalities:
-
+* Select categories of food and download them Open Food Facts
+* Upload the items in the DB
+* Partly or totally empty the database
