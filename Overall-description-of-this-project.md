@@ -6,10 +6,6 @@ Two Roles are differentiated:
 * the Administrator, who sets up the database and makes it ready for the User
 
 Therefore, the functionalities to each and everyone may get access to are basically different. They are listed here below :
-## Administrator
-* Select categories of food and download them Open Food Facts
-* Upload the items in the DB
-* Partly or totally empty the database
 
 ## User
 The core functionalities can be described as follows:
