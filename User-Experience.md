@@ -39,6 +39,9 @@ Currently, this main menu offers four options:
 Every time the user has ended iterating in one part of the program, he is redirected to this main menu.
 
 # Peculiarities
-
-
-
+-If the data belonging to a category seems obsolete, the User can download and then upload a new dataset. As the query is a REPLACE one, on the one hand he is sure that all his data are fresh and up to date. On the other hand, the records as "Best Product" are reset.
+-In order to make sure that their is a sufficient amount of food item to search into, the number of food items available in each category is displayed.
+-The Open Food Facts categories are organised in a sort of free text field. Therefore the field "categories" may contain up to 3, 4 different categories, sub-categories etc. For the sake of the simplicity, the get_better_diet database refers to only one category. 
+If the User does not find an item in a category he may have a look in a close one.
+-The list of categories proposed to the User represents the 15 most popular categories of Open Food Facts. In this short Application, every download of a category amounts to 1,000 rows max. 
+Note that the data are cleaned, as far as possible before been downloaded. More details in the connect_to_mysql module.
