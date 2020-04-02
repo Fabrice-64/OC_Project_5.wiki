@@ -1,17 +1,29 @@
-# Overall design
-![Overall Design of the program (to be improved)](https://github.com/Fabrice-64/OC_Project_5/blob/master/Documentation/Overall_Design.png)
-# Core functionalities
-Two Roles are differentiated: 
-* the normal User, who is interested in consulting the database for his own interest
-* the Administrator, who sets up the database and makes it ready for the User
-
-Therefore, the functionalities to each and everyone may get access to are basically different. They are listed here below :
+# Concept
+This application is built around the User Experience, in order to make it as simple as possible.
+As this is a project developed in the framework of an education program, do not expect functionalities or an interface at the state of the art. Look at it as a sandbox.
+However, this Wiki tries and explains as clearly as possible the ins and outs of this application so that anybody can play with it.
 
 # Requirements
 This application is developed using Python 3.8 and mySQL
 A requirements.txt file has been set up for further use of this Application.
-Python libraries used for this project are the following ones:
+Python external libraries used for this project are the following ones:
 * requests
 * mysql.connector
-* json
 
+# Internal libraries
+* curses
+* json
+* datetime
+* time
+* webbrowser
+
+# Development model
+This application is based on a MVC model, depicted in the picture here below.
+![Picture of Model View Controller structure of this application.](Documentation/Picture_MVC_Project_5.jpg)
+
+To be noticed: the Controller is linked to the View and Model via composite classes.
+Therefore: 
+As get_better_diet.py is the **Controller**, the composite class named UserDialog is to be found in this module.
+The component classes are:
+Interface(), which belongs to interface_management.py, which plays the **View** role.
+MySQLQueries(), from the module connect_to_mysql.py and ConnectToOFF(), from connect_to_OFF, with both form the **Model**.
