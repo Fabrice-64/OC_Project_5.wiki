@@ -19,8 +19,8 @@ Python external libraries used for this project are the following ones:
 
 # Development model
 This application is based on a MVC model, depicted in the picture here below.
-![Picture of Model View Controller structure of this application.](Documentation/Picture_MVC_Project_5.jpg)
 
+![Picture representing the implementation of MVC model in this App](https://github.com/Fabrice-64/OC_Project_5/blob/master/Documentation/Picture_MVC_Project_5.jpg)
 To be noticed: the Controller is linked to the View and Model via composite classes.
 Therefore: 
 As get_better_diet.py is the **Controller**, the composite class named UserDialog is to be found in this module.
