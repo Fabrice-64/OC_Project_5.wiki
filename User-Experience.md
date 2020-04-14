@@ -30,7 +30,11 @@ Immediately, the Open Facts Food disclaimer is displayed. The user is requested 
 * If he is OK with it, he can go further with the program
 * If he is NOT OK with, the program quits.
 
+
 To be noticed: in the current version, the T&C can only be scrolled down. I didn't get it through, yet how to scroll upwards :-/ 
+
+# Creation of a local Database
+At first use, once the user has approved the Terms and Conditions, he is oriented towards the creation of a local DB.
 
 # Getting to the main menu
 Once the User has accepted the Terms and Conditions, the main menu is displayed as a scroll-down list.
