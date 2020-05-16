@@ -2,9 +2,7 @@
 ## Database model
 The database is a mySQL database.
 
-The schema is available here:
-
-[Link to Get a Better Diet DB Schema](https://github.com/Fabrice-64/OC_Project_5/blob/master/Project_5_Deliverables/Project_5_schema.sql)
+The schema is available here is directly implemented when launching the program for the very first time. It uses SQLAlchemy to perform this task.
 
 The physical data model is available here:
 
