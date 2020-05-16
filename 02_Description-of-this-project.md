@@ -8,7 +8,8 @@ This application is developed using Python 3.8 and mySQL
 A requirements.txt file has been set up for further use of this Application.
 Python external libraries used for this project are the following ones:
 * requests
-* mysql.connector
+* mysql-connector
+* SQLALchemy
 
 # Internal libraries
 * curses
@@ -28,6 +29,6 @@ Therefore:
 As get_better_diet.py is the **Controller**, the composite class named UserDialog is to be found in this module.
 
 The component classes are:
-* Interface(), which belongs to interface_management.py, which plays the **View** role.
+* Interface: which belongs to interface_management.py, which plays the **View** role.
 
-* MySQLQueries(), from the module connect_to_mysql.py and ConnectToOFF(), from connect_to_OFF, with both form the **Model**.
+* ORMConnection: from the module connect_to_mysql.py and ConnectToOFF(), from connect_to_OFF, which both form the **Model**.
